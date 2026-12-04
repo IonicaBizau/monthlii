@@ -8,7 +8,6 @@ monthlii
 Create a new Monthlii client.
 
 #### Params
-
 - **Object** `options`: Client options.
 - **String** `options.api_key`: Your API key.
 - **String** `options.partner_id`: Your partner ID.
@@ -24,7 +23,6 @@ Add a quote method will save the clients details and loan
 requirements/terms. The revelant parties will be sent details of the quote.
 
 #### Params
-
 - **Object** `request`: Quote request object.
 
 #### Return
@@ -40,7 +38,6 @@ Get partner rental terms.
 Get the calculated quote amounts.
 
 #### Params
-
 - **Object** `param0`: Quote calculation request object.
 - **Number** `param0.financeBalance`: Finance balance amount.
 - **Number** `param0.rentalTerm`: Rental term duration.
@@ -52,7 +49,6 @@ Get the calculated quote amounts.
 Complete a quote method will set the quote as completed. The revelant parties will be sent details of the quote.
 
 #### Params
-
 - **Object** `request`: Quote complete request object.
 
 #### Return
